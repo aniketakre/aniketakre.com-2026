@@ -1,0 +1,55 @@
+name: Auto-Generate Blog Posts
+
+on:
+  # Run twice weekly: Monday and Thursday at 9:00 AM UTC
+  schedule:
+    - cron: '0 9 * * 1'  # Monday at 9 AM UTC
+    - cron: '0 9 * * 4'  # Thursday at 9 AM UTC
+  
+  # Allow manual trigger from GitHub Actions UI
+  workflow_dispatch:
+
+jobs:
+  generate-blog:
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+      
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+      
+      - name: Install dependencies
+        run: npm install
+      
+      - name: Generate blog post
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          HF_API_KEY: ${{ secrets.HF_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          AI_PROVIDER: ${{ secrets.AI_PROVIDER || 'gemini' }}
+        run: npm run generate-blog
+      
+      - name: Generate featured image
+        env:
+          HF_API_KEY: ${{ secrets.HF_API_KEY }}
+        run: npm run generate-image
+        continue-on-error: true  # Don't fail if image generation fails
+      
+      - name: Commit and push changes
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add blog_data.json scripts/used_topics.json assets/images/blog-*.jpg
+          git diff --quiet && git diff --staged --quiet || (git commit -m "🤖 Auto-generated blog post [skip ci]" && git push)
+      
+      - name: Summary
+        run: |
+          echo "✅ Blog post generated and published!"
+          echo "Check blog_data.json for the new post."

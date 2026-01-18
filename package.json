@@ -1,0 +1,22 @@
+{
+  "name": "aniketakre-portfolio",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "generate-blog": "node scripts/generate-blog-post.js",
+    "generate-blog-demo": "node scripts/generate-blog-demo.js",
+    "generate-image": "node scripts/generate-image.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "@huggingface/inference": "^2.8.1",
+    "axios": "^1.7.9",
+    "sharp": "^0.33.5",
+    "slugify": "^1.6.6"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}

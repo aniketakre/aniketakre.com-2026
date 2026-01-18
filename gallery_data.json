@@ -1,0 +1,88 @@
+{
+  "galleries": [
+    {
+      "id": "airshow",
+      "title": "Air Show 2018 - Aviation Photography",
+      "slug": "airshow",
+      "description": "High-speed aviation photography capturing the power and grace of aircraft in flight.",
+      "category": "aviation",
+      "coverImage": "assets/images/49789018893_727c39383d_o-1024x683.jpg",
+      "location": "Various",
+      "year": "2018",
+      "flickrEmbed": "<a data-flickr-embed=\"true\" href=\"https://www.flickr.com/photos/187760773@N06/albums/72157713942872226\" title=\"Air Show 2018\"><img src=\"https://live.staticflickr.com/65535/49789053498_e2e701c830_h.jpg\" width=\"1600\" height=\"1200\" alt=\"Air Show 2018\"/></a><script async src=\"//embedr.flickr.com/assets/client-code.js\" charset=\"utf-8\"></script>",
+      "flickrAlbumUrl": "https://www.flickr.com/photos/187760773@N06/albums/72157713942872226"
+    },
+    {
+      "id": "idy",
+      "title": "IDY 2018 - International Day of Yoga",
+      "slug": "idy",
+      "description": "Capturing the spirit and energy of International Day of Yoga celebrations.",
+      "category": "events",
+      "coverImage": "assets/images/MG_3514.jpg",
+      "location": "Budapest, Hungary",
+      "year": "2018",
+      "flickrEmbed": "<a data-flickr-embed=\"true\" data-footer=\"true\" href=\"https://www.flickr.com/photos/187760773@N06/albums/72157713944275333\" title=\"IDY 2018\"><img src=\"https://live.staticflickr.com/65535/49789163118_b4a890d0c0_h.jpg\" width=\"1600\" height=\"1200\" alt=\"IDY 2018\"/></a><script async src=\"//embedr.flickr.com/assets/client-code.js\" charset=\"utf-8\"></script>",
+      "flickrAlbumUrl": "https://www.flickr.com/photos/187760773@N06/albums/72157713944275333"
+    },
+    {
+      "id": "slider",
+      "title": "Slider Website - Portfolio Highlights",
+      "slug": "slider",
+      "description": "A curated collection showcasing diverse photography work for portfolio presentations.",
+      "category": "portfolio",
+      "coverImage": "assets/images/MG_2031.jpg",
+      "location": "Various",
+      "year": "2024",
+      "flickrEmbed": "<a data-flickr-embed=\"true\" data-footer=\"true\" href=\"https://www.flickr.com/photos/187760773@N06/albums/72177720316056883\" title=\"Slider website\"><img src=\"https://live.staticflickr.com/65535/53637062836_827791d921_c.jpg\" width=\"1600\" height=\"1200\" alt=\"Slider website\"/></a><script async src=\"//embedr.flickr.com/assets/client-code.js\" charset=\"utf-8\"></script>",
+      "flickrAlbumUrl": "https://www.flickr.com/photos/187760773@N06/albums/72177720316056883"
+    },
+    {
+      "id": "insta",
+      "title": "Instagram Highlights",
+      "slug": "insta",
+      "description": "A curated collection of my best Instagram moments and photography highlights.",
+      "category": "highlights",
+      "coverImage": "assets/images/MG_0848.jpg",
+      "location": "Various",
+      "year": "2020-2021",
+      "flickrEmbed": "<a data-flickr-embed=\"true\" data-footer=\"true\" href=\"https://www.flickr.com/photos/187760773@N06/albums/72157713944867722\" title=\"Insta\"><img src=\"https://live.staticflickr.com/65535/49789695116_00656e8b6c_b.jpg\" width=\"1600\" height=\"1200\" alt=\"Insta\"/></a><script async src=\"//embedr.flickr.com/assets/client-code.js\" charset=\"utf-8\"></script>",
+      "flickrAlbumUrl": "https://www.flickr.com/photos/187760773@N06/albums/72157713944867722"
+    },
+    {
+      "id": "kopaszigat",
+      "title": "Kopaszi-gát - Island Paradise",
+      "slug": "kopaszigat",
+      "description": "Capturing the natural beauty of Kopaszi-gát, a peaceful island retreat in Budapest.",
+      "category": "nature",
+      "coverImage": "assets/images/MG_3110.jpg",
+      "location": "Budapest, Hungary",
+      "year": "2021",
+      "flickrEmbed": "<a data-flickr-embed=\"true\" data-footer=\"true\" href=\"https://www.flickr.com/photos/187760773@N06/albums/72157713942966401\" title=\"Kopaszigat, Budapest Hungary\"><img src=\"https://live.staticflickr.com/65535/49789085163_7ee6f28582_h.jpg\" width=\"1600\" height=\"1200\" alt=\"Kopaszigat, Budapest Hungary\"/></a><script async src=\"//embedr.flickr.com/assets/client-code.js\" charset=\"utf-8\"></script>",
+      "flickrAlbumUrl": "https://www.flickr.com/photos/187760773@N06/albums/72157713942966401"
+    },
+    {
+      "id": "bakelit",
+      "title": "Bakelit - Music & Performance",
+      "slug": "bakelit",
+      "description": "Concert and music photography capturing the energy and emotion of live performances.",
+      "category": "music",
+      "coverImage": "assets/images/MG_2220.jpg",
+      "location": "Budapest, Hungary",
+      "year": "2021",
+      "flickrEmbed": "<a data-flickr-embed=\"true\" data-footer=\"true\" href=\"https://www.flickr.com/photos/187760773@N06/albums/72157713942737561\" title=\"Bakelit\"><img src=\"https://live.staticflickr.com/65535/49789547076_7eebbb4b06_h.jpg\" width=\"1600\" height=\"1200\" alt=\"Bakelit\"/></a><script async src=\"//embedr.flickr.com/assets/client-code.js\" charset=\"utf-8\"></script>",
+      "flickrAlbumUrl": "https://www.flickr.com/photos/187760773@N06/albums/72157713942737561"
+    },
+    {
+      "id": "fuveszkert",
+      "title": "Füvészkert - Botanical Garden",
+      "slug": "fuveszkert",
+      "description": "Exploring the beauty of Budapest's botanical garden through photography. Nature, plants, and serene landscapes.",
+      "category": "nature",
+      "coverImage": "assets/images/MG_2220.jpg",
+      "location": "Budapest, Hungary",
+      "year": "2020",
+      "flickrEmbed": "<a data-flickr-embed=\"true\" data-footer=\"true\" href=\"https://www.flickr.com/photos/187760773@N06/albums/72157713736495043\" title=\"Fuveszkert\"><img src=\"https://live.staticflickr.com/65535/49729791868_13d9120d24_h.jpg\" width=\"1600\" height=\"1200\" alt=\"Fuveszkert\"/></a><script async src=\"//embedr.flickr.com/assets/client-code.js\" charset=\"utf-8\"></script>",
+      "flickrAlbumUrl": "https://www.flickr.com/photos/187760773@N06/albums/72157713736495043"
+    }
+  ]
+}

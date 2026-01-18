@@ -1,0 +1,79 @@
+/* Flickr Embed Styling */
+.flickr-embed-container {
+  margin: 2rem 0;
+  text-align: center;
+}
+
+.flickr-embed-container iframe {
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+/* Flickr Slideshow Container */
+.flickr-slideshow-container {
+  margin: 2rem 0;
+  background: #000;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+.flickr-slideshow-container iframe {
+  display: block;
+  width: 100%;
+  min-height: 600px;
+  border: none;
+}
+
+.flickr-view-btn {
+  display: inline-block;
+  background: linear-gradient(135deg, #ff0084 0%, #33001b 100%);
+  color: white !important;
+  padding: 1rem 2.5rem;
+  border-radius: 30px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  transition: 0.3s;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-family: "Oswald";
+  box-shadow: 0 5px 20px rgba(255, 0, 132, 0.4);
+  text-decoration: none;
+}
+
+.flickr-view-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 30px rgba(255, 0, 132, 0.6);
+}
+
+.flickr-view-btn i {
+  font-size: 1.3rem;
+  margin-right: 0.75rem;
+}
+
+.gallery-placeholder {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: #0f0f0f;
+  border-radius: 8px;
+  border: 2px dashed #333;
+}
+
+.gallery-placeholder i {
+  font-size: 4rem;
+  color: #ff0084;
+  margin-bottom: 1rem;
+}
+
+.gallery-placeholder p {
+  color: #888;
+  font-size: 1.1rem;
+  margin: 0.5rem 0;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .flickr-slideshow-container iframe {
+    min-height: 400px;
+  }
+}

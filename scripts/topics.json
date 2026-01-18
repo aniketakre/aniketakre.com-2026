@@ -1,0 +1,404 @@
+{
+  "topics": [
+    {
+      "id": 1,
+      "title": "Mastering Natural Light: A Cinematographer's Complete Guide",
+      "category": "tips",
+      "keywords": ["natural light", "cinematography", "lighting techniques", "golden hour"],
+      "tags": ["lighting", "cinematography", "tips"],
+      "outline": "Introduction to natural light | Understanding light quality and direction | Golden hour and blue hour techniques | Diffusion and reflection methods | Common mistakes to avoid | Practical examples from famous films"
+    },
+    {
+      "id": 2,
+      "title": "The Ultimate Guide to Camera Movement: When and How to Use Each Technique",
+      "category": "tips",
+      "keywords": ["camera movement", "dolly", "crane", "steadicam", "gimbal"],
+      "tags": ["camera movement", "techniques", "cinematography"],
+      "outline": "Static shots and their power | Panning and tilting fundamentals | Dolly vs zoom: the Hitchcock effect | Steadicam and gimbal workflows | Crane and jib shots | Handheld aesthetics | Choosing the right movement for your story"
+    },
+    {
+      "id": 3,
+      "title": "Color Grading Secrets: From Log to Cinematic Look",
+      "category": "editing",
+      "keywords": ["color grading", "log footage", "luts", "davinci resolve"],
+      "tags": ["color grading", "post-production", "editing"],
+      "outline": "Understanding log profiles | Primary color correction workflow | Secondary corrections and power windows | Creating custom LUTs | Matching shots for continuity | Popular cinematic looks and how to achieve them"
+    },
+    {
+      "id": 4,
+      "title": "Budget Filmmaking: Professional Results with Affordable Gear",
+      "category": "gear",
+      "keywords": ["budget filmmaking", "affordable gear", "low budget", "indie film"],
+      "tags": ["budget", "gear", "indie"],
+      "outline": "Best budget cameras in 2026 | Affordable lens options | DIY lighting solutions | Audio on a budget | Stabilization without breaking the bank | Post-production tools | Real examples of budget films"
+    },
+    {
+      "id": 5,
+      "title": "Understanding Aspect Ratios: Choosing the Right Format for Your Story",
+      "category": "tips",
+      "keywords": ["aspect ratio", "16:9", "2.39:1", "anamorphic", "format"],
+      "tags": ["aspect ratio", "cinematography", "format"],
+      "outline": "History of aspect ratios | Common formats explained | Psychological impact of different ratios | Anamorphic vs spherical | Vertical video for social media | How to choose the right ratio | Cropping vs native shooting"
+    },
+    {
+      "id": 6,
+      "title": "The Art of Blocking: Directing Actors and Camera Together",
+      "category": "direction",
+      "keywords": ["blocking", "directing", "actor movement", "staging"],
+      "tags": ["directing", "blocking", "staging"],
+      "outline": "What is blocking and why it matters | Working with actors on movement | Camera blocking fundamentals | Creating depth and layers | Rehearsal techniques | Common blocking mistakes | Case studies from master directors"
+    },
+    {
+      "id": 7,
+      "title": "Lens Compression Explained: How Focal Length Shapes Your Story",
+      "category": "tips",
+      "keywords": ["lens compression", "focal length", "wide angle", "telephoto"],
+      "tags": ["lenses", "cinematography", "techniques"],
+      "outline": "Understanding focal length basics | Wide angle distortion and uses | Normal lenses for natural perspective | Telephoto compression effects | How compression affects emotion | Choosing focal lengths for different scenes"
+    },
+    {
+      "id": 8,
+      "title": "SMPTE Color Bars and Technical Standards Every Filmmaker Should Know",
+      "category": "insights",
+      "keywords": ["SMPTE", "color bars", "technical standards", "broadcast"],
+      "tags": ["technical", "standards", "professional"],
+      "outline": "What are SMPTE color bars | Understanding waveform monitors | Vectorscopes and color accuracy | Setting up your monitor correctly | Broadcast safe levels | Why technical standards matter | Modern workflow integration"
+    },
+    {
+      "id": 9,
+      "title": "Creating Depth: Foreground, Midground, and Background Composition",
+      "category": "tips",
+      "keywords": ["composition", "depth", "layers", "cinematography"],
+      "tags": ["composition", "cinematography", "techniques"],
+      "outline": "The three planes of composition | Using foreground elements effectively | Midground subject placement | Background storytelling | Depth of field considerations | Practical lighting for depth | Examples from cinema"
+    },
+    {
+      "id": 10,
+      "title": "AI in Filmmaking: Tools That Are Actually Useful in 2026",
+      "category": "ai",
+      "keywords": ["AI filmmaking", "artificial intelligence", "AI tools", "workflow"],
+      "tags": ["AI", "technology", "workflow"],
+      "outline": "Current state of AI in film | Script analysis and breakdown tools | AI-powered color matching | Automated rotoscoping and VFX | Voice synthesis and ADR | Upscaling and restoration | What AI can't replace | Ethical considerations"
+    },
+    {
+      "id": 11,
+      "title": "The 180-Degree Rule: When to Follow It and When to Break It",
+      "category": "tips",
+      "keywords": ["180 degree rule", "continuity", "editing", "screen direction"],
+      "tags": ["editing", "continuity", "rules"],
+      "outline": "What is the 180-degree rule | Why it exists and how it works | Setting up the line of action | Common mistakes and how to avoid them | When breaking the rule works | Modern approaches to screen direction | Practical examples"
+    },
+    {
+      "id": 12,
+      "title": "Sound Design for Picture: Creating Immersive Audio Landscapes",
+      "category": "editing",
+      "keywords": ["sound design", "audio", "foley", "mixing"],
+      "tags": ["sound", "audio", "post-production"],
+      "outline": "Importance of sound in filmmaking | Recording clean production audio | Foley artistry and techniques | Ambience and room tone | Sound effects libraries | Mixing for different platforms | Creating emotional impact with sound"
+    },
+    {
+      "id": 13,
+      "title": "Shooting in Log: Why, When, and How to Maximize Dynamic Range",
+      "category": "tips",
+      "keywords": ["log profile", "dynamic range", "S-Log", "V-Log", "C-Log"],
+      "tags": ["log", "dynamic range", "technical"],
+      "outline": "What is log and why use it | Different log profiles compared | Exposing log correctly | Monitoring with LUTs on set | Post-production workflow | When NOT to use log | Common mistakes and solutions"
+    },
+    {
+      "id": 14,
+      "title": "Gimbal Techniques: Smooth Moves for Dynamic Storytelling",
+      "category": "tips",
+      "keywords": ["gimbal", "stabilization", "ronin", "smooth movement"],
+      "tags": ["gimbal", "stabilization", "techniques"],
+      "outline": "Gimbal basics and setup | Balancing your camera properly | Walking techniques for smooth footage | Creative gimbal moves | Combining gimbal with other tools | Common mistakes | Gimbal vs steadicam"
+    },
+    {
+      "id": 15,
+      "title": "The Psychology of Color in Film: Using Color to Tell Stories",
+      "category": "insights",
+      "keywords": ["color psychology", "color theory", "film color", "mood"],
+      "tags": ["color", "psychology", "storytelling"],
+      "outline": "Color theory fundamentals | Emotional associations with colors | Color palettes in famous films | Using color for character development | Cultural considerations | Color contrast and harmony | Practical application in your projects"
+    },
+    {
+      "id": 16,
+      "title": "Anamorphic vs Spherical Lenses: A Complete Comparison",
+      "category": "gear",
+      "keywords": ["anamorphic", "spherical", "lenses", "comparison"],
+      "tags": ["lenses", "anamorphic", "gear"],
+      "outline": "What makes anamorphic different | The anamorphic look: flares and bokeh | Aspect ratio considerations | Cost and availability | Spherical advantages | Anamorphic adapters and budget options | Which to choose for your project"
+    },
+    {
+      "id": 17,
+      "title": "Lighting Ratios: Controlling Contrast and Mood",
+      "category": "tips",
+      "keywords": ["lighting ratio", "contrast", "key light", "fill light"],
+      "tags": ["lighting", "techniques", "cinematography"],
+      "outline": "Understanding lighting ratios | Measuring with a light meter | Low key vs high key lighting | Creating different moods | Ratios for different genres | Practical setups | Common ratio mistakes"
+    },
+    {
+      "id": 18,
+      "title": "Editing Rhythm: The Secret to Engaging Pacing",
+      "category": "editing",
+      "keywords": ["editing rhythm", "pacing", "timing", "cuts"],
+      "tags": ["editing", "pacing", "rhythm"],
+      "outline": "What is editing rhythm | The importance of pacing | Cutting on action vs emotion | Music and rhythm relationship | Building tension through editing | Fast vs slow pacing | Analyzing great editors"
+    },
+    {
+      "id": 19,
+      "title": "Working with Actors: A Cinematographer's Perspective",
+      "category": "direction",
+      "keywords": ["working with actors", "cinematography", "collaboration", "directing"],
+      "tags": ["actors", "collaboration", "directing"],
+      "outline": "The DP-actor relationship | Communicating technical needs | Making actors comfortable with camera | Blocking and movement collaboration | Lighting for performance | Handling difficult situations | Building trust on set"
+    },
+    {
+      "id": 20,
+      "title": "HDR Workflow: From Capture to Delivery",
+      "category": "insights",
+      "keywords": ["HDR", "high dynamic range", "workflow", "delivery"],
+      "tags": ["HDR", "workflow", "technical"],
+      "outline": "What is HDR and why it matters | HDR capture requirements | Monitoring HDR on set | Post-production workflow | HDR grading considerations | Delivery formats and standards | SDR conversion | Future of HDR"
+    },
+    {
+      "id": 21,
+      "title": "Storyboarding for Cinematographers: Visual Planning Techniques",
+      "category": "direction",
+      "keywords": ["storyboarding", "pre-production", "visual planning", "shot list"],
+      "tags": ["storyboarding", "pre-production", "planning"],
+      "outline": "Why storyboard as a DP | Traditional vs digital storyboarding | Shot listing techniques | Communicating with the director | Previz and animatics | Apps and tools | When to skip storyboarding"
+    },
+    {
+      "id": 22,
+      "title": "Low-Light Cinematography: Techniques for Shooting in the Dark",
+      "category": "tips",
+      "keywords": ["low light", "night shooting", "ISO", "noise"],
+      "tags": ["low light", "night", "techniques"],
+      "outline": "Understanding low-light challenges | Camera sensor technology | ISO and noise management | Fast lenses for low light | Lighting strategies for night scenes | Post-production noise reduction | Embracing grain and texture"
+    },
+    {
+      "id": 23,
+      "title": "The Rule of Thirds and Beyond: Advanced Composition Techniques",
+      "category": "tips",
+      "keywords": ["rule of thirds", "composition", "framing", "golden ratio"],
+      "tags": ["composition", "framing", "techniques"],
+      "outline": "Rule of thirds explained | Golden ratio and Fibonacci spiral | Leading lines and diagonals | Symmetry and balance | Negative space | Breaking composition rules | Cultural considerations in framing"
+    },
+    {
+      "id": 24,
+      "title": "Film vs Digital: The Debate in 2026",
+      "category": "insights",
+      "keywords": ["film vs digital", "35mm", "digital cinema", "comparison"],
+      "tags": ["film", "digital", "comparison"],
+      "outline": "Current state of film in 2026 | Cost comparison | Aesthetic differences | Workflow considerations | When to choose film | Digital emulation of film | The future of both formats"
+    },
+    {
+      "id": 25,
+      "title": "Practical Effects vs CGI: A Cinematographer's Guide",
+      "category": "insights",
+      "keywords": ["practical effects", "CGI", "VFX", "in-camera"],
+      "tags": ["VFX", "practical", "effects"],
+      "outline": "The value of practical effects | Planning for VFX on set | Green screen best practices | Lighting for CGI integration | Tracking markers and reference | Collaboration with VFX team | Hybrid approaches"
+    },
+    {
+      "id": 26,
+      "title": "Exposure Triangle Mastery: ISO, Aperture, and Shutter Speed",
+      "category": "tips",
+      "keywords": ["exposure triangle", "ISO", "aperture", "shutter speed"],
+      "tags": ["exposure", "technical", "fundamentals"],
+      "outline": "Understanding the exposure triangle | ISO and sensor sensitivity | Aperture and depth of field | Shutter speed and motion blur | The 180-degree shutter rule | Balancing all three | Creative uses of exposure"
+    },
+    {
+      "id": 27,
+      "title": "Monitoring on Set: Choosing and Using the Right Tools",
+      "category": "gear",
+      "keywords": ["monitoring", "on-set monitor", "field monitor", "calibration"],
+      "tags": ["monitoring", "gear", "on-set"],
+      "outline": "Why proper monitoring matters | Monitor specifications to consider | Calibration techniques | Using scopes and waveforms | Wireless monitoring solutions | Budget vs professional options | Building a monitoring workflow"
+    },
+    {
+      "id": 28,
+      "title": "The Art of the Long Take: Planning and Executing Complex Shots",
+      "category": "breakdown",
+      "keywords": ["long take", "one shot", "oner", "complex shots"],
+      "tags": ["long take", "techniques", "planning"],
+      "outline": "Famous long takes in cinema | Why use a long take | Planning and choreography | Technical challenges | Rehearsal process | Camera movement coordination | When it goes wrong | Alternatives to consider"
+    },
+    {
+      "id": 29,
+      "title": "Drone Cinematography: Aerial Shots That Elevate Your Story",
+      "category": "tips",
+      "keywords": ["drone", "aerial", "UAV", "cinematography"],
+      "tags": ["drone", "aerial", "techniques"],
+      "outline": "Drone regulations and licensing | Choosing the right drone | Camera and gimbal options | Flight planning and safety | Creative aerial movements | Integrating drone shots | Post-production workflow | Common mistakes"
+    },
+    {
+      "id": 30,
+      "title": "Lighting for Interviews: Professional Setups for Every Budget",
+      "category": "tips",
+      "keywords": ["interview lighting", "three-point lighting", "talking heads"],
+      "tags": ["lighting", "interviews", "techniques"],
+      "outline": "Three-point lighting fundamentals | Natural light interviews | Budget LED solutions | Professional interview setups | Background separation | Dealing with glasses and reflections | Location challenges | Multiple subject setups"
+    },
+    {
+      "id": 31,
+      "title": "Understanding Codecs: From ProRes to H.265",
+      "category": "insights",
+      "keywords": ["codecs", "ProRes", "H.264", "H.265", "compression"],
+      "tags": ["codecs", "technical", "workflow"],
+      "outline": "What are codecs and why they matter | Lossy vs lossless compression | ProRes family explained | H.264 and H.265 comparison | RAW formats | Choosing the right codec | Storage and workflow considerations"
+    },
+    {
+      "id": 32,
+      "title": "Cinematic Transitions: Beyond the Basic Cut",
+      "category": "editing",
+      "keywords": ["transitions", "editing", "cuts", "wipes"],
+      "tags": ["editing", "transitions", "techniques"],
+      "outline": "The power of the straight cut | Match cuts and their impact | J-cuts and L-cuts for smooth audio | Whip pans and swish pans | Invisible transitions | When to use effects transitions | Transition timing and rhythm"
+    },
+    {
+      "id": 33,
+      "title": "Building Your Cinematography Reel: What to Include and What to Skip",
+      "category": "insights",
+      "keywords": ["demo reel", "portfolio", "cinematography reel", "career"],
+      "tags": ["career", "portfolio", "reel"],
+      "outline": "Purpose of a demo reel | Selecting your best work | Reel structure and pacing | Length considerations | Music selection | Showing range vs consistency | Online presence | Updating your reel"
+    },
+    {
+      "id": 34,
+      "title": "Shooting Slow Motion: Frame Rates, Shutter Speed, and Creative Uses",
+      "category": "tips",
+      "keywords": ["slow motion", "high frame rate", "fps", "shutter speed"],
+      "tags": ["slow motion", "techniques", "creative"],
+      "outline": "Understanding frame rates | The relationship between fps and shutter | Lighting for high frame rates | Creative uses of slow motion | When slow motion works | Common mistakes | Post-production speed ramping"
+    },
+    {
+      "id": 35,
+      "title": "The Cinematographer's Toolkit: Essential Gear Beyond the Camera",
+      "category": "gear",
+      "keywords": ["cinematography gear", "toolkit", "essential equipment", "accessories"],
+      "tags": ["gear", "toolkit", "essentials"],
+      "outline": "Must-have accessories | Filters and their uses | Light meters and color meters | Lens cleaning and maintenance | Gaffer tape and practical tools | Organization and cases | Building your kit over time"
+    },
+    {
+      "id": 36,
+      "title": "Motivated Lighting: Making Your Lights Feel Natural",
+      "category": "tips",
+      "keywords": ["motivated lighting", "natural lighting", "practical lights", "realism"],
+      "tags": ["lighting", "techniques", "realism"],
+      "outline": "What is motivated lighting | Using practical lights effectively | Window light techniques | Creating believable sources | Hiding your lights | Balancing practicals with film lights | Day for night and night for day"
+    },
+    {
+      "id": 37,
+      "title": "Shooting Vertical Video: Adapting Cinematography for Social Media",
+      "category": "insights",
+      "keywords": ["vertical video", "social media", "9:16", "mobile"],
+      "tags": ["vertical", "social media", "modern"],
+      "outline": "The rise of vertical video | Composition for 9:16 | Shooting strategies | Dual format workflows | Lighting for vertical | Editing considerations | Platform-specific requirements | Future of vertical content"
+    },
+    {
+      "id": 38,
+      "title": "Film Grain and Texture: Adding Character to Digital Footage",
+      "category": "editing",
+      "keywords": ["film grain", "texture", "digital", "post-production"],
+      "tags": ["grain", "texture", "post-production"],
+      "outline": "Why add grain to digital | Understanding grain structure | Film emulation plugins | Grain vs noise | Applying grain correctly | Grain for different formats | Balancing grain with resolution"
+    },
+    {
+      "id": 39,
+      "title": "The Director of Photography's Role: More Than Just Operating Camera",
+      "category": "insights",
+      "keywords": ["DP role", "cinematographer", "responsibilities", "career"],
+      "tags": ["career", "DP", "responsibilities"],
+      "outline": "What does a DP actually do | Pre-production responsibilities | Collaboration with director | Managing the camera team | Technical vs creative decisions | Set etiquette and leadership | Career progression"
+    },
+    {
+      "id": 40,
+      "title": "Shooting in Extreme Weather: Protecting Your Gear and Getting the Shot",
+      "category": "tips",
+      "keywords": ["extreme weather", "rain", "cold", "heat", "protection"],
+      "tags": ["weather", "protection", "techniques"],
+      "outline": "Weather challenges for cinematographers | Rain covers and protection | Cold weather battery management | Heat and sensor issues | Lens fogging solutions | Crew safety considerations | Insurance and backup plans"
+    },
+    {
+      "id": 41,
+      "title": "AI-Powered Color Matching: Speeding Up Your Workflow",
+      "category": "ai",
+      "keywords": ["AI color matching", "color grading", "automation", "workflow"],
+      "tags": ["AI", "color grading", "workflow"],
+      "outline": "Current AI color tools | How AI color matching works | Setting up reference frames | Accuracy and limitations | Manual refinement needed | Time savings analysis | Best practices | Future developments"
+    },
+    {
+      "id": 42,
+      "title": "Shooting Documentaries: Adapting Cinematography to Reality",
+      "category": "tips",
+      "keywords": ["documentary", "run and gun", "observational", "reality"],
+      "tags": ["documentary", "techniques", "genre"],
+      "outline": "Documentary vs narrative cinematography | Run-and-gun techniques | Lighting real locations | Audio challenges | Building trust with subjects | Handheld vs stabilized | Ethical considerations | Post-production workflow"
+    },
+    {
+      "id": 43,
+      "title": "The Science of Bokeh: Understanding Out-of-Focus Areas",
+      "category": "tips",
+      "keywords": ["bokeh", "depth of field", "aperture", "lenses"],
+      "tags": ["bokeh", "lenses", "technical"],
+      "outline": "What creates bokeh | Aperture blade design | Lens characteristics affecting bokeh | Anamorphic bokeh | Good vs bad bokeh | Creative uses | Bokeh in different focal lengths | Practical applications"
+    },
+    {
+      "id": 44,
+      "title": "Lighting Dark Skin Tones: Techniques for Beautiful Representation",
+      "category": "tips",
+      "keywords": ["dark skin tones", "lighting", "representation", "diversity"],
+      "tags": ["lighting", "diversity", "techniques"],
+      "outline": "Historical issues in cinematography | Understanding melanin and light | Proper exposure techniques | Lighting setups for darker skin | Color temperature considerations | Post-production color grading | Testing and communication"
+    },
+    {
+      "id": 45,
+      "title": "Time-Lapse Cinematography: From Setup to Final Edit",
+      "category": "tips",
+      "keywords": ["time-lapse", "interval shooting", "motion control", "workflow"],
+      "tags": ["time-lapse", "techniques", "creative"],
+      "outline": "Time-lapse fundamentals | Calculating intervals | Camera settings and stability | Motion control options | Lighting challenges | Flicker reduction | Post-production assembly | Creative applications"
+    },
+    {
+      "id": 46,
+      "title": "The Art of the Establishing Shot: Setting Scene and Mood",
+      "category": "tips",
+      "keywords": ["establishing shot", "wide shot", "scene setting", "composition"],
+      "tags": ["composition", "storytelling", "techniques"],
+      "outline": "Purpose of establishing shots | Wide vs extreme wide | Timing and placement | Information vs mystery | Movement in establishing shots | Avoiding clichés | Modern approaches | Examples from great films"
+    },
+    {
+      "id": 47,
+      "title": "Shooting Music Videos: Creative Freedom and Technical Challenges",
+      "category": "breakdown",
+      "keywords": ["music video", "creative", "techniques", "genre"],
+      "tags": ["music video", "creative", "genre"],
+      "outline": "Music video cinematography unique aspects | Working with performance | Sync and timing | Creative lighting approaches | Movement and energy | Budget considerations | Collaboration with director | Building a music video portfolio"
+    },
+    {
+      "id": 48,
+      "title": "Understanding Waveforms and Scopes: Essential Monitoring Tools",
+      "category": "insights",
+      "keywords": ["waveform", "vectorscope", "scopes", "monitoring"],
+      "tags": ["technical", "monitoring", "tools"],
+      "outline": "Why use scopes | Waveform monitor explained | Vectorscope for color | RGB parade | Histogram vs waveform | Using scopes on set | Post-production applications | Common mistakes"
+    },
+    {
+      "id": 49,
+      "title": "Shooting Green Screen: Best Practices for Clean Keys",
+      "category": "tips",
+      "keywords": ["green screen", "chroma key", "VFX", "keying"],
+      "tags": ["green screen", "VFX", "techniques"],
+      "outline": "Green vs blue screen | Proper lighting setup | Distance and spill management | Camera settings for keying | Dealing with hair and edges | Motion blur considerations | Common problems and solutions | Working with VFX team"
+    },
+    {
+      "id": 50,
+      "title": "The Power of Negative Space: Composition for Impact",
+      "category": "tips",
+      "keywords": ["negative space", "composition", "minimalism", "framing"],
+      "tags": ["composition", "techniques", "minimalism"],
+      "outline": "What is negative space | Psychological impact | Using emptiness for emphasis | Balancing positive and negative | Cultural considerations | Movement through negative space | Examples from cinema | When to use it"
+    }
+  ]
+}
